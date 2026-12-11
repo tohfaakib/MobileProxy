@@ -31,10 +31,12 @@ sequenceDiagram
 
 | Modem Model | Mode | Status |
 |---|---|---|
-| Huawei E3131 | HiLink | Tested previously (v0.1 script) |
-| Huawei E3372 / E3372h | HiLink | Tested previously (v0.1 script) |
-| Huawei E3531 | HiLink | Tested previously (v0.1 script) |
+| Huawei E3131 | HiLink | Verified on original v0.1 script; updated CLI hardware re-test pending |
+| Huawei E3372 / E3372h | HiLink | Verified on original v0.1 script; updated CLI hardware re-test pending |
+| Huawei E3531 | HiLink | Verified on original v0.1 script; updated CLI hardware re-test pending |
 | Other Huawei HiLink modems | HiLink | Untested; may require payload adjustment depending on firmware |
+
+> **Verification scope:** The updated CLI, stdlib XML parser, Huawei `<error>` handling, and PR #1 hardening fixes are verified with automated mock-based `pytest` tests in CI. Physical modem re-validation of the updated CLI is pending.
 
 > **Note:** Connect **one modem at a time** when changing its subnet so there is no IP ambiguity on `192.168.8.1`.
 
